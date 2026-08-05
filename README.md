@@ -15,6 +15,9 @@ This repository contains pre-trained REINFORCE policy checkpoints (`.npz` + `.js
 |------|-------------|
 | `policy_task_medium.json` | Trained policy weights (JSON export) for medium-difficulty task |
 | `policy_task_medium_best.npz` | Best-performing checkpoint (NumPy compressed) for medium-difficulty task |
+| `LICENSE` | MIT license |
+
+> **Note:** the repository previously carried two orphaned git submodule references — `Supply-Chain-Disruption-Management_OpenEnv` and `openenv-upgraded` — recorded in the initial commit but never backed by a `.gitmodules` file. Neither target is resolvable today (the former points to a commit not present on GitHub; the latter to `openenv-project`'s initial commit). Both were removed as stray artifacts; this repo is a self-contained policy-file release.
 
 ## 🚀 Related Repo
 
